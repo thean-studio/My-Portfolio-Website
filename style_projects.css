@@ -1,0 +1,143 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background: radial-gradient(ellipse 512px 512px at center, rgba(74, 86, 157, 0.5), #FFFFFF);
+  color: #333;
+}
+
+/* NavBar */
+
+header {
+  background: transparent;
+  box-shadow: 0 0px 8px rgba(0, 0, 0, 0.1);
+  width: auto;
+  margin-top: 20px;
+  margin-left: 492px;
+  margin-right: 436px;
+  margin-bottom: 0px;
+  border: #2B2C34 1px solid;
+  border-radius: 32px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+}
+
+.navlinks .logo {
+  display: flex;
+}
+
+.navlinks .logo img {
+  display: flex;
+  height: 36px;
+  object-fit: contain;
+  padding: 4px 4px;
+}
+
+.navlinks {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+  margin-left: -48px;
+  margin-bottom: 16px;
+}
+
+.navlinks a {
+  color: #2B2C34;
+  text-decoration: none;
+}
+
+.navlinks a.active {
+  color: #9A4EAB;
+  font-weight: 800;
+  background-color: #f1f1f1;
+  padding: 6px 24px;
+  border-radius: 8px;
+}
+
+.navlinks a.inactive {
+  color: black;
+  font-weight: 400;
+  padding: 6px 24px;
+}
+
+.navlinks a:hover {
+  color: #9A4EAB;
+  font-weight: 600;
+  background-color: #f1f1f1;
+  padding: 6px 24px;
+  border-radius: 8px;
+  transform: translateY(-3px);
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+li {
+  display: flex;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Section A */
+
+main {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 32px;
+  padding-top: 128px;
+  padding-left: 48px;
+  padding-right: 192px;
+  padding-bottom: 56px;
+  flex-wrap: wrap;
+}
+
+.page_title {
+  width: 1920px;
+}
+
+.social {
+  margin-top: 32px;
+}
+
+.social a {
+  color: #2B2C34;
+  text-decoration: none;
+  margin-right: 16px;
+}
+
+.social a:hover {
+  color: #9A4EAB;
+}
+
+h1 {
+  font-family: 'Funnel Display';
+  font-size: 96px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+p {
+  color: #7D7D83;
+  font-family: 'Belgan Aesthetic';
+  font-size: 18px;
+  line-height: 28px;
+}
+
+/* Section B */
+
+.projects_flyer_right img {
+  width: 512px;
+  margin-top: 32px;
+}
+
+.projects_flyer_left img {
+  width: 512px;
+  margin-top: 32px;
+}
+
